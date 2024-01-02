@@ -1,4 +1,55 @@
 11. Eleven kan skelne mellem override og overload af metoder.
+
+**Override**:
+
+* Når du arver fra en baseklasse, kan du erstatte eller "override" en metode i den afledte klasse med en ny implementering.
+* Dette sker normalt, når den afledte klasse ønsker at give en specifik implementering af en metode, som allerede er defineret i dens baseklasse.
+* For at markere, at du erstatter en metode i en baseklasse, bruger du nøgleordet "override" i sprog som C# eller Java.
+
+Eksempel i C#:
+```csharp
+class BaseClass
+{
+    public virtual void Display()
+    {
+        Console.WriteLine("Base Class Display");
+    }
+}
+
+class DerivedClass : BaseClass
+{
+    public override void Display()
+    {
+        Console.WriteLine("Derived Class Display");
+    }
+}
+```
+**Overload**:
+
+* Overload refererer til at have flere metoder i samme klasse med samme navn, men med forskellige parametre (forskellig antal eller typer af parametre).
+* Det gør det muligt for en klasse at udføre lignende operationer, men med varierende input.
+* Overloading er baseret på signaturerne af metoder, så de skal have enten forskellige antal parametre eller forskellige typer parametre.
+
+Eksempel i C#:
+```csharp
+class MathOperations
+{
+    public int Add(int a, int b)
+    {
+        return a + b;
+    }
+
+    public double Add(double a, double b)
+    {
+        return a + b;
+    }
+}
+```
+Sammenfattende:
+
+* Override handler om at erstatte en metode i en afledt klasse, som allerede er defineret i dens baseklasse.
+* Overload handler om at have flere metoder med samme navn i en klasse, men med forskellige parametre.
+
 12. Eleven kan begrunde valget af "access modifiers"/virkefelter.
 13. Eleven kan oprette og implementere et selvudviklet interface.
 14. Eleven kan benytte funktion pointer/callback.
