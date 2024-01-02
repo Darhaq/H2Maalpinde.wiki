@@ -51,6 +51,18 @@ Sammenfattende:
 * Overload handler om at have flere metoder med samme navn i en klasse, men med forskellige parametre.
 
 12. Eleven kan begrunde valget af "access modifiers"/virkefelter.
+Access modifiers styrer, hvilken del af din kode der kan tilgås fra andre dele af koden. De spiller en vigtig rolle i at definere, hvordan klasser, metoder, felter og egenskaber er tilgængelige og bruges. Her er nogle access modifiers og deres begrundelser:
+
+1. **Public (offentlig)**:
+* **Begrundelse**: Gør elementet tilgængeligt fra enhver del af koden, inklusive uden for klassen eller forsamlingen.
+* **Anvendelse**: Bruges, når du ønsker, at et element skal være frit tilgængeligt fra enhver del af programmet.
+```csharp
+public class Example
+{
+    public int PublicField;
+    public void PublicMethod() { }
+}
+```
 13. Eleven kan oprette og implementere et selvudviklet interface.
 14. Eleven kan benytte funktion pointer/callback.
 15. Eleven kan udarbejde UML klassediagrammer.
