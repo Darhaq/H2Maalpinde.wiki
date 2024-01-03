@@ -63,6 +63,17 @@ public class Example
     public void PublicMethod() { }
 }
 ```
+
+**Private (privat)**:
+* **Begrundelse**: Begrænser adgangen til elementet kun inden for den samme klasse.
+* **Anvendelse**: Bruges, når du ønsker at skjule implementeringsdetaljer og forhindre direkte adgang fra eksterne dele af koden.
+```csharp
+public class Example
+{
+    private int privateField;
+    private void PrivateMethod() { }
+}
+```
 13. Eleven kan oprette og implementere et selvudviklet interface.
 14. Eleven kan benytte funktion pointer/callback.
 15. Eleven kan udarbejde UML klassediagrammer.
