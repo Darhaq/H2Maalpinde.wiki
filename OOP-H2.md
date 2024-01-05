@@ -64,7 +64,7 @@ public class Example
 }
 ```
 
-**Private (privat)**:
+2. **Private (privat)**:
 * **Begrundelse**: Begrænser adgangen til elementet kun inden for den samme klasse.
 * **Anvendelse**: Bruges, når du ønsker at skjule implementeringsdetaljer og forhindre direkte adgang fra eksterne dele af koden.
 ```csharp
@@ -74,6 +74,68 @@ public class Example
     private void PrivateMethod() { }
 }
 ```
+
+3. Protected (beskyttet):
+
+* Begrundelse: Gør elementet tilgængeligt inden for den samme klasse og dens afledte klasser.
+* Anvendelse: Bruges, når du ønsker, at elementet skal være tilgængeligt for afledte klasser, men stadig vil begrænse adgangen fra andre dele af koden.
+```csharp
+public class BaseClass
+{
+    protected int ProtectedField;
+}
+
+public class DerivedClass : BaseClass
+{
+    public void AccessProtectedField()
+    {
+        ProtectedField = 10; // Tilladt, da det er beskyttet og afledt klasse kan tilgå det.
+    }
+}
+```
+
+4. Internal (intern):
+* Begrundelse: Gør elementet tilgængeligt kun inden for den samme forsamling (assembly).
+* Anvendelse: Bruges, når du ønsker at dele elementer mellem klasser inden for samme assembly, men vil begrænse adgangen fra eksterne assembly'er.
+```csharp
+internal class InternalExample
+{
+    internal int InternalField;
+}
+```
+
+5. Protected Internal (beskyttet intern):
+* Begrundelse: Gør elementet tilgængeligt inden for samme klasse, dens afledte klasser og inden for samme assembly.
+* Anvendelse: Bruges, når du vil kombinere egenskaberne af protected og internal.
+```csharp
+protected internal class ProtectedInternalExample
+{
+    protected internal int ProtectedInternalField;
+}
+```
+6. Private Protected (privat beskyttet):
+* Begrundelse: Gør elementet tilgængeligt kun inden for den samme klasse eller dens afledte klasser i samme assembly.
+* Anvendelse: Bruges, når du vil have adgang i en afledt klasse, men kun inden for samme assembly.
+´´´csharp
+public class BaseClass
+{
+    private protected int PrivateProtectedField;
+}
+
+public class DerivedClass : BaseClass
+{
+    public void AccessPrivateProtectedField()
+    {
+        PrivateProtectedField = 5; // Tilladt, da det er privat beskyttet og afledt klasse i samme assembly.
+    }
+}
+```
+**Begrundelse**:
+
+* Valget af access modifiers afhænger af principperne om informationsskjoldning (encapsulation), sikkerhed og modulær design.
+* Ved at begrænse adgangen til felter og metoder kan du opretholde et klart interface og beskytte klassens interne implementering.
+* Passende brug af access modifiers hjælper med at reducere kompleksiteten, forbedre sikkerheden og gøre koden mere vedligeholdelig.
+
 13. Eleven kan oprette og implementere et selvudviklet interface.
 14. Eleven kan benytte funktion pointer/callback.
 15. Eleven kan udarbejde UML klassediagrammer.
