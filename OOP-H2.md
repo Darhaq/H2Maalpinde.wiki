@@ -75,10 +75,10 @@ public class Example
 }
 ```
 
-3. Protected (beskyttet):
+3. **Protected (beskyttet)**:
 
-* Begrundelse: Gør elementet tilgængeligt inden for den samme klasse og dens afledte klasser.
-* Anvendelse: Bruges, når du ønsker, at elementet skal være tilgængeligt for afledte klasser, men stadig vil begrænse adgangen fra andre dele af koden.
+* **Begrundelse**: Gør elementet tilgængeligt inden for den samme klasse og dens afledte klasser.
+* **Anvendelse**: Bruges, når du ønsker, at elementet skal være tilgængeligt for afledte klasser, men stadig vil begrænse adgangen fra andre dele af koden.
 ```csharp
 public class BaseClass
 {
@@ -94,9 +94,9 @@ public class DerivedClass : BaseClass
 }
 ```
 
-4. Internal (intern):
-* Begrundelse: Gør elementet tilgængeligt kun inden for den samme forsamling (assembly).
-* Anvendelse: Bruges, når du ønsker at dele elementer mellem klasser inden for samme assembly, men vil begrænse adgangen fra eksterne assembly'er.
+4. **Internal (intern)**:
+* **Begrundelse**: Gør elementet tilgængeligt kun inden for den samme forsamling (assembly).
+* **Anvendelse**: Bruges, når du ønsker at dele elementer mellem klasser inden for samme assembly, men vil begrænse adgangen fra eksterne assembly'er.
 ```csharp
 internal class InternalExample
 {
@@ -104,19 +104,20 @@ internal class InternalExample
 }
 ```
 
-5. Protected Internal (beskyttet intern):
-* Begrundelse: Gør elementet tilgængeligt inden for samme klasse, dens afledte klasser og inden for samme assembly.
-* Anvendelse: Bruges, når du vil kombinere egenskaberne af protected og internal.
+5. **Protected Internal (beskyttet intern)**:
+* **Begrundelse**: Gør elementet tilgængeligt inden for samme klasse, dens afledte klasser og inden for samme assembly.
+* **Anvendelse**: Bruges, når du vil kombinere egenskaberne af protected og internal.
 ```csharp
 protected internal class ProtectedInternalExample
 {
     protected internal int ProtectedInternalField;
 }
 ```
-6. Private Protected (privat beskyttet):
-* Begrundelse: Gør elementet tilgængeligt kun inden for den samme klasse eller dens afledte klasser i samme assembly.
-* Anvendelse: Bruges, når du vil have adgang i en afledt klasse, men kun inden for samme assembly.
-´´´csharp
+6. **Private Protected (privat beskyttet)**:
+* **Begrundelse**: Gør elementet tilgængeligt kun inden for den samme klasse eller dens afledte klasser i samme assembly.
+* **Anvendelse**: Bruges, når du vil have adgang i en afledt klasse, men kun inden for samme assembly.
+
+```csharp
 public class BaseClass
 {
     private protected int PrivateProtectedField;
@@ -130,6 +131,7 @@ public class DerivedClass : BaseClass
     }
 }
 ```
+
 **Begrundelse**:
 
 * Valget af access modifiers afhænger af principperne om informationsskjoldning (encapsulation), sikkerhed og modulær design.
