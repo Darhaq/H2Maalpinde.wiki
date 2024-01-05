@@ -270,6 +270,9 @@ I dette eksempel:
 Dette eksempel illustrerer brugen af delegates som funktionspointers i C#. 
 
 15. Eleven kan udarbejde UML klassediagrammer.
+
+
+
 16. Eleven kan designe en simpel domænemodel baseret på best practice.
 17. Eleven kan redegøre for betydningen af løs kobling og afhængigheder mellem moduler.
 18. Eleven kan udføre asynkron programmering med threads, herunder anvende forskellige thread klasser.
