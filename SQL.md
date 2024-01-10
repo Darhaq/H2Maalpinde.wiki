@@ -170,6 +170,7 @@ LIMIT 5
 It will extract the 5 records with the lowest prices
 
 
+![image](https://github.com/Darhaq/H2Maalpinde/assets/116630093/eca33d2c-1787-4836-9b4c-5ccad4442f9d)
 
 The OFFSET parameter is used with LIMIT to skip a number of records. 
 
@@ -201,35 +202,37 @@ A data table is filled with values. There are different types of values.
 Text values and Numeric Values.
 
 
-
+![image](https://github.com/Darhaq/H2Maalpinde/assets/116630093/913950cb-b8c8-4f96-a11c-8416005d90ef)
 
 When data comes in the form of numbers you can do calculations with the values.
 
-
 You can include calculations in the results table
 
+```SQL
 SELECT name, price+delivery AS TOTAL
 FROM sales
-
+```
 
 You can give columns a temporary name (or alias) using the AS keyword
  
-
 Run the query and look at the results table header
 
+```SQL
 SELECT name, price*delivery AS multiplication
 FROM sales
+```
 
-
+![image](https://github.com/Darhaq/H2Maalpinde/assets/116630093/9132ca56-e49e-45e0-a6d6-3046996b2a5b)
 
 A piece of text data is technically called a string. An operation that you can do with strings is concatenation.
 
 
 Concatenation joins strings together. Run the code to see the results table.
 
+```SQL
 SELECT CONCAT(first_name, last_name)
 FROM employees
-
+```
 
 ⭐ Values can have different data types
 
@@ -257,3 +260,6 @@ My answer:
 SELECT player_name, set_1+set_2+set_3 AS Total 
 FROM matches
 ```
+
+
+
