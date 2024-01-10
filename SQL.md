@@ -1,4 +1,4 @@
-Relational Databases:
+## Relational Databases:
 
 ⭐ relational databases store information in interconnected tables
 
@@ -7,11 +7,12 @@ Relational Databases:
 ⭐ you can query data FROM different tables in the database
 
 
-Debugging:
+## Debugging:
 
 The * symbol allows you to select all the fields in a table. This way you can avoid typos when listing field names.
 
 example:
+
 ```SQL
 SELECT *
 FROM departments
@@ -21,11 +22,12 @@ Line breaks are not needed for your queries to run without errors. Organizing yo
 
 Example:
 
+```SQL
 SELECT title FROM movies
+```
 
 
-
-Standards & Best Practices:
+## Standards & Best Practices:
 
 To explain their SQL queries, data professionals use comments.
 
@@ -33,10 +35,11 @@ Complete the code with double hyphens (--) to add a comment
 
 Example:
 
+```SQL
 -- extracts movie titles
 SELECT title
 FROM movies
-
+```
 
 If you need to make comments with multiple lines, you can use  /* … */ block comments.
 
@@ -44,22 +47,22 @@ Complete the block comment to explain the query
 
 Example:
 
+```SQL
 /*
 This query selects the address and phone number fields
 */
 SELECT address, phone
 FROM customers
-
+```
 
 SQL code is case-insensitive for command words like SELECT and FROM. 
 
 The code below will run without errors:
-
+```SQL
 select title
 from movies
-
+```
 * The Code Playground is also case-insensitive for field and table names. This might not be the case if you write queries in a different SQL environment.
-
 
 
 ⭐ You can add comments to your code with the double hyphens (--)
@@ -70,40 +73,46 @@ from movies
 
 
 
-Sorting Data:
+## Sorting Data:
 
 The ORDER BY command is used to sort the extracted data in the results table.
 
 Example:
 
+```SQL
 SELECT *
 FROM movies
 ORDER BY year
-
+```
 
 
 By default the ORDER BY command sorts the data in ascending order. This means that the records in the results table will be ordered from smallest to largest year.
 
-
+```SQL
+SELECT *
+FROM movies
+ORDER BY year
+```
 
 Your extracted data will be sorted in ascending order by default. If you need the data sorted in descending order (from largest to smallest) you need to add the DESC keyword. 
 
 Complete the query to sort data in descending order
 
+```SQL
 SELECT *
 FROM customers
 ORDER BY age DESC
-
-
+```
 
 By default, data is sorted in ascending order. You can use the explicit ASC keyword to clarify and make your queries more readable, particularly when writing complex queries.
 
 Complete the query and make it explicit for the reader that the result table will be sorted in ascending order
 
+```SQL
 SELECT *
 FROM customers
 ORDER BY age ASC
-
+```
 
 
 You can also sort data by a field that contains text. The default ascending order for text is alphabetical order.
@@ -122,41 +131,43 @@ dog, cat, ant: DESC
 
 
 
-
-Limiting Data:
+## Limiting Data:
 
 The LIMIT keyword extracts a limited number of records.
 
 Complete the SQL query to extract the first 10 records
 
+```SQL
 SELECT *
 FROM employees
 LIMIT 10
-
+```
 
 
 LIMIT is usually combined with ORDER BY to extract the records that rank the highest/lowest.
 
 Complete to select the 10 most expensive products
 
+```SQL
 SELECT *
 FROM products
 ORDER BY price DESC
 LIMIT 10
-
+```
 
 
 LIMIT is applied as the last operation. The results will be sorted first, then limited.
 
 What will this query extract?
 
+```SQL
 SELECT *
 FROM products
 ORDER BY price ASC
 LIMIT 5
+```
 
 It will extract the 5 records with the lowest prices
-
 
 
 
@@ -164,9 +175,11 @@ The OFFSET parameter is used with LIMIT to skip a number of records.
 
 Change the OFFSET number to see the effect on the results table
 
+```SQL
 SELECT title
 FROM movies
 LIMIT 3 OFFSET 2
+```
 
 OFFSET 2 will skip the first 2 rows
 and start extracting from the 3rd record
@@ -181,7 +194,7 @@ and start extracting from the 3rd record
 
 
 
-Data Types:
+## Data Types:
 
 A data table is filled with values. There are different types of values.
 
