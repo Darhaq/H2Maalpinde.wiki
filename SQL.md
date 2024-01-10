@@ -1,0 +1,246 @@
+Relational Databases:
+
+⭐ relational databases store information in interconnected tables
+
+⭐ keys connect tables in a relational database 
+
+⭐ you can query data FROM different tables in the database
+
+
+Debugging:
+
+The * symbol allows you to select all the fields in a table. This way you can avoid typos when listing field names.
+
+example:
+```SQL
+SELECT *
+FROM departments
+```
+
+Line breaks are not needed for your queries to run without errors. Organizing your query into different lines makes the code easier to read by humans.
+
+Example:
+
+SELECT title FROM movies
+
+
+
+Standards & Best Practices:
+
+To explain their SQL queries, data professionals use comments.
+
+Complete the code with double hyphens (--) to add a comment
+
+Example:
+
+-- extracts movie titles
+SELECT title
+FROM movies
+
+
+If you need to make comments with multiple lines, you can use  /* … */ block comments.
+
+Complete the block comment to explain the query
+
+Example:
+
+/*
+This query selects the address and phone number fields
+*/
+SELECT address, phone
+FROM customers
+
+
+SQL code is case-insensitive for command words like SELECT and FROM. 
+
+The code below will run without errors:
+
+select title
+from movies
+
+* The Code Playground is also case-insensitive for field and table names. This might not be the case if you write queries in a different SQL environment.
+
+
+
+⭐ You can add comments to your code with the double hyphens (--)
+
+⭐ You can add a block comment with /* … */ 
+
+⭐ SQL is a case-insensitive language.
+
+
+
+Sorting Data:
+
+The ORDER BY command is used to sort the extracted data in the results table.
+
+Example:
+
+SELECT *
+FROM movies
+ORDER BY year
+
+
+
+By default the ORDER BY command sorts the data in ascending order. This means that the records in the results table will be ordered from smallest to largest year.
+
+
+
+Your extracted data will be sorted in ascending order by default. If you need the data sorted in descending order (from largest to smallest) you need to add the DESC keyword. 
+
+Complete the query to sort data in descending order
+
+SELECT *
+FROM customers
+ORDER BY age DESC
+
+
+
+By default, data is sorted in ascending order. You can use the explicit ASC keyword to clarify and make your queries more readable, particularly when writing complex queries.
+
+Complete the query and make it explicit for the reader that the result table will be sorted in ascending order
+
+SELECT *
+FROM customers
+ORDER BY age ASC
+
+
+
+You can also sort data by a field that contains text. The default ascending order for text is alphabetical order.
+
+Match the order with the keyword
+
+ant, cat, dog: ASC
+dog, cat, ant: DESC
+
+
+⭐ You can sort extracted data with the ORDER BY command
+
+⭐ DESC sorts data in descending order (from largest to smallest, or Z to A)
+
+⭐ ASC sorts data in ascending order (from smallest to largest, or A to Z)
+
+
+
+
+Limiting Data:
+
+The LIMIT keyword extracts a limited number of records.
+
+Complete the SQL query to extract the first 10 records
+
+SELECT *
+FROM employees
+LIMIT 10
+
+
+
+LIMIT is usually combined with ORDER BY to extract the records that rank the highest/lowest.
+
+Complete to select the 10 most expensive products
+
+SELECT *
+FROM products
+ORDER BY price DESC
+LIMIT 10
+
+
+
+LIMIT is applied as the last operation. The results will be sorted first, then limited.
+
+What will this query extract?
+
+SELECT *
+FROM products
+ORDER BY price ASC
+LIMIT 5
+
+It will extract the 5 records with the lowest prices
+
+
+
+
+The OFFSET parameter is used with LIMIT to skip a number of records. 
+
+Change the OFFSET number to see the effect on the results table
+
+SELECT title
+FROM movies
+LIMIT 3 OFFSET 2
+
+OFFSET 2 will skip the first 2 rows
+and start extracting from the 3rd record
+
+
+
+⭐ LIMIT is used to reduce the number of records in a results table
+
+⭐ OFFSET skips a number of records
+
+⭐ ORDER BY can be combined with LIMIT and OFFSET
+
+
+
+Data Types:
+
+A data table is filled with values. There are different types of values.
+
+Text values and Numeric Values.
+
+
+
+
+When data comes in the form of numbers you can do calculations with the values.
+
+
+You can include calculations in the results table
+
+SELECT name, price+delivery AS TOTAL
+FROM sales
+
+
+You can give columns a temporary name (or alias) using the AS keyword
+ 
+
+Run the query and look at the results table header
+
+SELECT name, price*delivery AS multiplication
+FROM sales
+
+
+
+A piece of text data is technically called a string. An operation that you can do with strings is concatenation.
+
+
+Concatenation joins strings together. Run the code to see the results table.
+
+SELECT CONCAT(first_name, last_name)
+FROM employees
+
+
+⭐ Values can have different data types
+
+⭐ String is the data type for text values
+
+⭐ You can do calculations with the values in numerical fields
+
+
+
+
+### Tennis Tournament
+
+You are organizing a tennis tournament with multiple matches. Each match consists of three sets, and players earn scores in each set.
+
+You have the following matches table:
+
+![image](https://github.com/Darhaq/H2Maalpinde/assets/116630093/3febe657-45da-44ef-a41b-ce4624ce9dfc)
+
+Write a query to select the players' names and the total points as a field called Total.
+
+My answer:
+
+```SQL
+-- select players` names and the total points as Total
+SELECT player_name, set_1+set_2+set_3 AS Total 
+FROM matches
+```
