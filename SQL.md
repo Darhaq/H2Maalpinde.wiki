@@ -263,3 +263,101 @@ FROM matches
 
 
 
+## Filtering Data
+
+**WHERE** is used to extract records that meet a condition.
+
+Complete the query to extract the studio records with name='Walt Disney'
+
+```SQL
+SELECT *
+FROM studio
+name = 'Walt Disney'
+```
+
+
+When referring to string values in SQL code, you need to use single quotation marks around the text.
+
+```SQL
+SELECT *
+FROM studio
+WHERE name = 'Walt Disney'
+```
+
+
+![image](https://github.com/Darhaq/H2Maalpinde/assets/116630093/311396a4-42e8-4866-a768-b2e87081660b)
+
+You can also create conditions for filtering with numerical values. The highlighted records meet a condition. This condition is…
+
+year > 2000
+
+
+You can use comparison operations to access data that meets a condition.
+
+```SQL
+5 < 9
+```
+
+A comparison operation always results in one of these two outcomes: Yes (True) or No (False)
+
+```SQL
+50 > 100
+```
+
+![image](https://github.com/Darhaq/H2Maalpinde/assets/116630093/be3f9d67-3a9f-4b0c-8557-796eec0fc180)
+
+Which movies meets the condition year > 2010 (after 2010)
+
+Frozen
+
+```SQL
+SELECT title
+FROM movies
+WHERE year > 2000
+```
+
+This query extracts… Movies after 2000
+
+
+The condition we use to filter records comes after WHERE. Only records that make the condition True will be extracted
+
+Complete the query
+
+```SQL
+SELECT title
+FROM movies
+WHERE year < 1990
+```
+
+Complete the query to filter the songs that are longer than 3 minutes
+
+```SQL
+SELECT *
+FROM songs
+WHERE length > 3
+```
+
+Filter the books that were published in 2023
+
+```SQL
+SELECT titles
+FROM books
+WHERE year = 2023
+```
+
+Filter the books in the novel category
+
+```SQL
+SELECT title
+FROM books
+WHERE category = 'novel'
+```
+
+⭐ WHERE is used to filter data based on specific conditions
+
+⭐ Comparison operations are needed to create different conditions
+
+⭐ String values in SQL code need to be surrounded by quotes.
+
+
+
