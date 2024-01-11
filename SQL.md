@@ -377,3 +377,110 @@ SELECT *
 FROM books
 WHERE genre = 'Fiction'
 ```
+
+
+## Pattern Matching
+
+The LIKE keyword is used with the WHERE command to search for patterns in string values.
+
+Complete the query to extract all the Avengers comics
+
+```SQL
+SELECT *
+FROM comics
+WHERE title LIKE 'The Avengers%'
+```
+
+The % symbol can replace any number of characters (one, multiple or none) in a string to create patterns.
+
+```SQL
+SELECT title
+FROM comics
+WHERE title LIKE 'The Avengers%'
+```
+
+![image](https://github.com/Darhaq/H2Maalpinde/assets/116630093/8fa6520e-2e14-41a6-8033-22adaf82449f)
+
+
+The % special symbol is known as a wildcard and is used to create patterns. 
+
+You can use patterns to extract email addresses that share the same domain.
+
+Select the string that matches the pattern '%gmail.com'
+
+r.simpsons@mail.com
+r.simpsons@gmail.us
+r.simpsons@gmail.com - **Dette er det rigtige svar**
+
+
+LIKE is used to filter strings, so you must enclose the pattern in **single quotes ' '**.
+
+```SQL
+SELECT email
+FROM users
+WHERE email LIKE '%gmail.com'
+```
+
+The % wildcard can be used in any part of the pattern and as many times as needed.
+
+Extract all the titles that contain the word Avengers
+
+```SQL
+SELECT *
+FROM comics
+WHERE title LIKE '%Avengers%'
+```
+
+Patterns with the LIKE operator are case-sensitive in most database systems. This means that the pattern will treat uppercase and lowercase characters as different.
+
+```SQL
+SELECT *
+FROM comics
+WHERE title LIKE 'the Avengers%' --Because it's case-sensitive, it will only work with a big T (The Avengers)
+```
+
+
+The % symbol stands for any number of characters, including zero characters.
+
+Which pattern matches both 'service fee' and 'fee refund' values?
+
+'fee%'
+'%fee%' - This is the correct answer
+'%fee'
+
+
+LIKE is used to find patterns in… string fields
+
+
+When numbers are part of a string they can also be matched with patterns.
+
+Which record will be extracted by the query?
+
+![image](https://github.com/Darhaq/H2Maalpinde/assets/116630093/6189035d-b264-4d91-9e38-b85472319667)
+
+```SQL
+SELECT *
+FROM comics
+WHERE title LIKE 'Spider-Man 2%'
+```
+
+2nd
+1st - **This is the correct answer**
+
+
+Which strings will match the pattern 'Package%1%'?
+
+Select all correct answers.
+
+Package 10E: Business Plan - **This one is the correct answer**
+
+Package 25A: Economy Plan
+
+Package AD1: Intermediate Plan - **And this one is the correct answer**
+
+
+⭐ LIKE is used to search for patterns in string fields
+
+⭐ LIKE patterns are case-sensitive
+
+⭐ When a string field contains numbers, they are treated as characters
