@@ -361,3 +361,19 @@ WHERE category = 'novel'
 
 
 
+## Online Bookstore
+
+You are working as a data analyst for an online bookstore.
+
+You have the following table called books
+
+![image](https://github.com/Darhaq/H2Maalpinde/assets/116630093/fd9aa0cb-b7a5-4203-9995-4ada8dfa459b)
+
+Write a query to select all fields from the books table, but only retrieve the books that belong to the 'Fiction' genre.
+
+```SQL
+-- select all fields, filter by genre 'Fiction'
+SELECT *
+FROM books
+WHERE genre = 'Fiction'
+```
