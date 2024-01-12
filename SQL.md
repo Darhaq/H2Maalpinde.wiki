@@ -517,3 +517,14 @@ AB8
 A4B8 - **This is the correct answer**
 
 
+You can include multiple queries in your SQL code. You just need to separate them with a semicolon(;)
+
+```SQL
+SELECT name, code
+FROM products;
+
+SELECT name
+FROM products
+WHERE code LIKE 'A_B_';
+```
+
