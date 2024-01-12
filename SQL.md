@@ -503,3 +503,17 @@ SELECT name, price
 FROM desserts
 WHERE name LIKE 'chocolate%'
 ```
+
+
+## Advanced Pattern Matching
+
+The **underscore symbol _** is another wildcard and represents 1 single character only.
+
+Which product code matches the pattern **'A_B8'**?
+
+A8B5
+A15B8
+AB8
+A4B8 - **This is the correct answer**
+
+
