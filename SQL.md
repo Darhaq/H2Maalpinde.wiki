@@ -484,3 +484,22 @@ Package AD1: Intermediate Plan - **And this one is the correct answer**
 ⭐ LIKE patterns are case-sensitive
 
 ⭐ When a string field contains numbers, they are treated as characters
+
+
+## Chocolate!
+
+A restaurant is creating a new dessert menu and wants to identify desserts with names that include the word 'chocolate'. You are given the following desserts table:
+
+![image](https://github.com/Darhaq/H2Maalpinde/assets/116630093/eb88acaa-a8c3-499e-85bd-d92dfdd3e8b6)
+
+Write a query to select the dessert name and price from the desserts table where the dessert name contains the word 'chocolate'.
+
+```SQL
+/*
+select the dessert name and price
+where the name contains 'chocolate'
+*/
+SELECT name, price
+FROM desserts
+WHERE name LIKE 'chocolate%'
+```
