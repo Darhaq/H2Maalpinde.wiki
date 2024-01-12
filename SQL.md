@@ -445,7 +445,9 @@ The % symbol stands for any number of characters, including zero characters.
 Which pattern matches both 'service fee' and 'fee refund' values?
 
 'fee%'
+
 '%fee%' - This is the correct answer
+
 '%fee'
 
 
@@ -512,8 +514,11 @@ The **underscore symbol _** is another wildcard and represents 1 single characte
 Which product code matches the pattern **'A_B8'**?
 
 A8B5
+
 A15B8
+
 AB8
+
 A4B8 - **This is the correct answer**
 
 
@@ -545,4 +550,72 @@ Use LOWER (or UPPER) with LIKE in the WHERE command line for case-insensitive pa
 SELECT title
 FROM books
 WHERE LOWER(title) LIKE '%cooking%'
+```
+
+The query performs a case-insensitive pattern search and produces a results table with book titles…
+
+unchanged - **This is the correct answer**
+in lowercase
+
+
+You can use both UPPER() and LOWER() operations for case-insensitive pattern matching.
+
+The characters in your pattern then just need to match your operation.
+
+```SQL
+SELECT name
+FROM employees
+WHERE UPPER(name) LIKE 'DAN%'
+```
+
+Complete the query to perform a case-insensitive pattern search
+
+```SQL
+SELECT title
+FROM books
+WHERE LOWER(title) LIKE '%robots%'
+```
+
+⭐ the underscore _ wildcard represents any single character in a pattern
+
+⭐ You can use UPPER() and LOWER() commands to perform case-insensitive pattern searches.
+
+
+
+## SQL Conditions
+
+You can use conditions to write more precise queries and extract only the data you need.
+
+You are already familiar with the >, < and = comparison operators.
+
+ 
+
+There are more comparison operators you can use to make your queries more precise.
+
+greater than or equal to **>=**
+
+less than or equal to **<=**
+
+not equal to **<>**
+
+
+When running a filtering query. Only those records that make the condition true will be extracted.
+
+The code below will result in 2 tables. The first one helps us to see which records meet the condition. The second one is the result of the filtering query.
+
+```SQL
+SELECT year, year > 2000 AS result
+FROM movies;
+```
+
+The not equal operator <> can be used with both numbers and string values.
+
+![image](https://github.com/Darhaq/H2Maalpinde/assets/116630093/0492909f-4fec-4260-88da-44caf47e7338)
+
+```SQL
+/*The semicolon isn't required for single queries, but it's a good practice to use 
+ semicolons for clarity, consistency and readability*/
+SELECT *
+FROM songs
+WHERE category <> 'Jazz';
 ```
