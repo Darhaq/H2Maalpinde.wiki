@@ -528,3 +528,21 @@ FROM products
 WHERE code LIKE 'A_B_';
 ```
 
+Patterns are case-sensitive. 
+
+LOWER() and UPPER() commands are used to convert strings to lower or uppercase.
+
+```SQL
+SELECT LOWER(title)
+FROM movies;
+SELECT UPPER(title)
+FROM movies;
+```
+
+Use LOWER (or UPPER) with LIKE in the WHERE command line for case-insensitive pattern matching
+
+```SQL
+SELECT title
+FROM books
+WHERE LOWER(title) LIKE '%cooking%'
+```
